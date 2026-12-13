@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ColorIsland</string>
+    <string name="framework_missing">Нет соединения с фреймворком. Включите модуль, перезагрузитесь и откройте приложение.</string>
+    <string name="syncing">Фреймворк подключён. Синхронизация настроек…</string>
+    <string name="ready">Настройки синхронизированы · В области действия модуля должен быть включён System UI</string>
+    <string name="sync_error">Настройки не синхронизированы. Повторите попытку или откройте приложение заново.</string>
+    <string name="demo_channel">Проверка ColorIsland</string>
+    <string name="demo_title">Тестовая загрузка ColorIsland</string>
+    <string name="demo_text">Загружено %1$d%%</string>
+    <string name="cancel">Отменить</string>
+    <string name="pause">Пауза</string>
+    <string name="resume">Продолжить</string>
+    <string name="paused">Загрузка приостановлена</string>
+    <string name="event_channel">События ColorIsland</string>
+    <string name="event_charging">Зарядка подключена</string>
+    <string name="event_bluetooth">Bluetooth</string>
+    <string name="message_title">Посылка уже в пути</string>
+    <string name="message_text">Курьер прибудет примерно через 12 минут</string>
+    <string name="permission_denied">Разрешите уведомления ColorIsland для событий и тестов.</string>
+</resources>

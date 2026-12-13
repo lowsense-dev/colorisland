@@ -1,0 +1,51 @@
+plugins {
+    id 'com.android.application' version '9.5.1'
+    id 'org.jetbrains.kotlin.plugin.compose' version '2.4.21'
+}
+
+android {
+    namespace 'io.github.colorisland'
+    compileSdk 37
+
+    defaultConfig {
+        applicationId 'io.github.colorisland'
+        minSdk 36
+        targetSdk 37
+        versionCode 3
+        versionName '0.2.1'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildFeatures {
+        compose true
+        buildConfig true
+    }
+
+    buildTypes {
+        release {
+            // Match the upstream signing fallback for local builds.
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    testOptions {
+        unitTests.includeAndroidResources = true
+    }
+}
+
+dependencies {
+    implementation 'androidx.activity:activity-compose:1.13.0'
+    implementation 'androidx.compose.foundation:foundation:1.12.1'
+    implementation 'androidx.compose.ui:ui:1.12.1'
+    implementation 'androidx.compose.material3:material3:1.5.0-rc01'
+    compileOnly 'io.github.libxposed:api:102.0.0'
+    implementation 'io.github.libxposed:service:102.0.0'
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.18.1'
+    testImplementation 'androidx.compose.ui:ui-test-junit4:1.12.1'
+    debugImplementation 'androidx.compose.ui:ui-test-manifest:1.12.1'
+}

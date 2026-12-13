@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">ColorIsland</string>
+    <string name="framework_missing">Framework not connected. Enable the module, reboot and reopen this app.</string>
+    <string name="syncing">Framework connected. Syncing settings…</string>
+    <string name="ready">Settings synced · System UI must be enabled in the module scope</string>
+    <string name="sync_error">Settings were not synced. Tap Refresh or reopen this app.</string>
+    <string name="demo_channel">ColorIsland test</string>
+    <string name="demo_title">ColorIsland test download</string>
+    <string name="demo_text">%1$d%% downloaded</string>
+    <string name="cancel">Cancel</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+    <string name="paused">Download paused</string>
+    <string name="event_channel">ColorIsland events</string>
+    <string name="event_charging">Charging connected</string>
+    <string name="event_bluetooth">Bluetooth</string>
+    <string name="message_title">A parcel is on its way</string>
+    <string name="message_text">The courier will arrive in about 12 minutes</string>
+    <string name="permission_denied">Allow ColorIsland notifications for events and tests.</string>
+</resources>
